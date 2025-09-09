@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARIS STORE - Payment Options</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Arial', sans-serif;
+        }
+        .payment-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .qr-image {
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <header class="text-center py-10">
+        <h1 class="text-5xl font-bold bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">
+            HARIS STORE
+        </h1>
+        <p class="text-lg mt-4">Informasi Pembayaran</p>
+    </header>
+
+    <main class="container mx-auto px-4 pb-16">
+        <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <!-- GoPay Section -->
+            <div class="payment-card p-6">
+                <h3 class="text-2xl font-semibold mb-4 text-green-400">GoPay</h3>
+                <p class="mb-4">Nomor GoPay: 089507983446</p>
+                <p class="mb-4">A/N: DIANxxx</p>
+            </div>
+
+            <!-- DANA Section -->
+            <div class="payment-card p-6">
+                <h3 class="text-2xl font-semibold mb-4 text-blue-400">DANA</h3>
+                <p class="mb-4">Nomor DANA: 089507983446</p>
+                <p class="mb-4">A/N: ACH Rxxx</p>
+            </div>
+
+            <!-- OVO Section -->
+            <div class="payment-card p-6">
+                <h3 class="text-2xl font-semibold mb-4 text-purple-400">OVO</h3>
+                <p class="mb-4">Nomor OVO: 089507983446</p>
+                <p class="mb-4">A/N: ACH Rxxx</p>
+            </div>
+
+            <!-- QRIS Section -->
+            <div class="payment-card p-6">
+                <h3 class="text-2xl font-semibold mb-4 text-red-400">QRIS</h3>
+                <p class="mb-4">Scan QR Code untuk pembayaran QRIS</p>
+                <p class="mb-4">A/N: Haris Store</p>
+                <div class="flex justify-center mb-4">
+                    <img src="https://files.catbox.moe/y2qfje.jpg" alt="Square QR code image for QRIS payment method showing a black and white QR code pattern in a digital wallet style with rounded corners, high contrast for easy scanning, representing secure Indonesian payment gateway" class="qr-image w-48 h-48">
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+</content>
+</create_file>
